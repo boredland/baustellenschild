@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-11-29T23:32:52.697619Z",
+    "last_updated": "2026-11-30T04:39:38.796725Z",
     "total": 1168,
-    "errors": 23,
+    "errors": 27,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -8685,7 +8685,7 @@
       "gemarkung_label": "Sindlingen Bezirk 60",
       "flur": "1",
       "flurstueck": "196/507",
-      "fetched_at": "2026-06-14T19:36:21.935411+00:00",
+      "fetched_at": "2026-11-30T04:26:52.598574+00:00",
       "permit_number": "B-2021-551-6",
       "description": "Rückbau- und Wiedererrichten des Daches in geänderter Form mit Anbau von EG bis DG zur Wohnraumerweiterung eines Einfamilienwohnhauses",
       "site_address": "Risselsteinweg 31",
