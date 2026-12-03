@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-02T03:33:00.521421Z",
+    "last_updated": "2026-12-03T03:07:09.648463Z",
     "total": 1168,
-    "errors": 23,
+    "errors": 19,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -6243,9 +6243,9 @@
       "gemarkung_label": "Flughafen Bezirk 72",
       "flur": "1",
       "flurstueck": "253/4",
-      "fetched_at": "2026-06-15T07:19:52.261359+00:00",
+      "fetched_at": "2026-12-03T02:48:35.213126+00:00",
       "permit_number": "B-2023-393-6",
-      "description": "Abbruch und Neubau der Lärmschutzwand entlang des nördlichen Airportrings, Gebäude 90",
+      "description": "Abbruch und Neubau der Lärmschutzwand entlang des nördlichen...",
       "site_address": "Flughafen Frankfurt Main 90",
       "parcel_info": "Flughafen Bezirk 72 (518), 1, 253/4",
       "builder_name": "Fraport AG Frankfurt Airport Services Worldwide",
@@ -23388,7 +23388,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "39",
       "flurstueck": "372/56",
-      "fetched_at": "2026-08-14T11:26:11.120071+00:00",
+      "fetched_at": "2026-12-03T02:57:05.349982+00:00",
       "permit_number": "B-2023-97-3",
       "description": "Errichtung einer Pilotanlage für Plastikrecycling",
       "site_address": "Gwinnerstraße 27 - 33",
@@ -23430,7 +23430,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "40",
       "flurstueck": "308/15",
-      "fetched_at": "2026-08-14T11:35:52.248421+00:00",
+      "fetched_at": "2026-12-03T03:04:46.351040+00:00",
       "permit_number": "B-2018-1625-3",
       "description": "Nutzungsänderung von Lager- und Ausstellungsräumen in religiöse Gebets- und \nGemeinderäume im EG und KG, Errichtung von Treppenaufgängen und \nAnbau von zwei Vordächern sowie Teilrückbau der offenen Halle",
       "site_address": "Kruppstraße 134",
