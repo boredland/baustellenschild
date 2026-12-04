@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-04T04:02:31.088157Z",
+    "last_updated": "2026-12-04T14:08:24.793411Z",
     "total": 1168,
-    "errors": 25,
+    "errors": 21,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -23642,7 +23642,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "41",
       "flurstueck": "8/104",
-      "fetched_at": "2026-08-14T12:06:50.470331+00:00",
+      "fetched_at": "2026-12-04T13:53:16.494141+00:00",
       "permit_number": "B-2023-418-3",
       "description": "Errichtung eines Rechenzentrums FR 12 (DC) mit \nangeschlossenem Büro-/Lagerbereich (FOH), \neines Generatorengebäudes (GT), eines Trafostationsgebäudes (SubS) \nund die Herstellung von 25 Parkplätzen",
       "site_address": "Gwinnerstraße 26",
@@ -23660,7 +23660,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "41",
       "flurstueck": "14/100",
-      "fetched_at": "2026-08-14T12:44:55.564903+00:00",
+      "fetched_at": "2026-12-04T14:01:28.485235+00:00",
       "permit_number": "B-2017-1027-3",
       "description": "Rückbau der Dachkonstruktion, Aufstockung um ein Vollgeschoss auf \nVerwaltungsgebäude als Archiv, Aufstockung von einem Vollgeschoss\nauf einem Staffelgeschoss auf gewerblich genutzter Halle als Beherbergungsbetrieb, \nsowie Nutzungsänderung von Werkstatt in eine Garage mit 2 Stellplätzen und 3 Außenstellplätzen",
       "site_address": "Flinschstraße 37",
