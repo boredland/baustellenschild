@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-05T12:39:24.110954Z",
+    "last_updated": "2026-12-05T21:02:35.213057Z",
     "total": 1168,
-    "errors": 20,
+    "errors": 28,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -23723,7 +23723,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "4",
       "flurstueck": "100/0",
-      "fetched_at": "2026-08-14T16:26:44.913481+00:00",
+      "fetched_at": "2026-12-05T20:49:23.578564+00:00",
       "permit_number": "B-2018-1316-3",
       "description": "Errichtung von 2 Mehrfamilienhäusern mit insgesamt \n23 Wohnungen auf einer Mittelgarage",
       "site_address": "Zeuläckerstraße 8a - 8b",
@@ -23744,7 +23744,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "7",
       "flurstueck": "21/3",
-      "fetched_at": "2026-08-14T17:29:12.878230+00:00",
+      "fetched_at": "2026-12-05T20:57:45.082161+00:00",
       "permit_number": "B-2019-430-3",
       "description": "Aufteilung von 1 WE in 2 WE mit Nutzungsänderung von Scheune\nin Wohnraum mit Anbau eines Wintergartens und Errichten eines \nBalkons als Zugang der 2. WE an einem Zweifamilienhaus, \nsowie Nutzungsänderung des Wirtschaftsgebäudes in Atelier\nals freiberufliche Nutzung nach § 13 BauNVO",
       "site_address": "Hofgartenweg 3",
