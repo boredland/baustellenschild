@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-06T10:15:08.207321Z",
+    "last_updated": "2026-12-06T18:47:36.379724Z",
     "total": 1168,
     "errors": 25,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
@@ -23801,7 +23801,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "10",
       "flurstueck": "37/0",
-      "fetched_at": "2026-08-14T20:07:19.228504+00:00",
+      "fetched_at": "2026-12-06T18:43:26.170901+00:00",
       "permit_number": "B-2024-337-3",
       "description": "Nutzungsänderung Fachwerkgebäude",
       "site_address": "Niedergasse 12",
