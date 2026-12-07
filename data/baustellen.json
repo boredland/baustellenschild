@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-07T09:33:08.408465Z",
+    "last_updated": "2026-12-07T23:23:49.508263Z",
     "total": 1168,
-    "errors": 20,
+    "errors": 24,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -23880,7 +23880,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "12",
       "flurstueck": "239/7",
-      "fetched_at": "2026-08-14T21:49:03.537578+00:00",
+      "fetched_at": "2026-12-07T23:14:44.880421+00:00",
       "permit_number": "B-2020-399-3",
       "description": "Errichten von zwei Technikgebäuden sowie \nHerstellen von 4 Stellplätzen für ein Umspannwerk",
       "site_address": "Am Galgen (Wohnplatz) 5",
