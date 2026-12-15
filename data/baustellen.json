@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-14T22:09:51.020822Z",
+    "last_updated": "2026-12-15T16:10:05.834316Z",
     "total": 1168,
     "errors": 24,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
@@ -2659,7 +2659,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "46",
       "flurstueck": "254/5",
-      "fetched_at": "2026-08-15T07:04:54.723603+00:00",
+      "fetched_at": "2026-12-15T16:05:58.432903+00:00",
       "permit_number": "B-2017-408-3",
       "description": "Nachtrag zu B-2010-79-3:\nBrandschutzrelevante Grundrissänderungen...",
       "site_address": "Victor-Slotosch-Straße 20",
@@ -5011,7 +5011,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "47",
       "flurstueck": "56/14",
-      "fetched_at": "2026-08-15T07:22:30.142038+00:00",
+      "fetched_at": "2026-12-15T16:08:39.819596+00:00",
       "permit_number": "B-2015-770-3",
       "description": "Teilweiser Rückbau einer Lagerhalle mit Fassadenänderungen und Neubau von Büroräumen mit Toiletten sowie brandschutzrelevanten Grundrissänderungen",
       "site_address": "Röntgenstraße 10",
