@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-16T07:52:02.578521Z",
+    "last_updated": "2026-12-16T18:49:52.793927Z",
     "total": 1168,
-    "errors": 24,
+    "errors": 25,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -7396,7 +7396,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "48",
       "flurstueck": "3/87",
-      "fetched_at": "2026-08-15T08:30:52.738574+00:00",
+      "fetched_at": "2026-12-16T18:48:11.717329+00:00",
       "permit_number": "B-2017-1935-3",
       "description": "Abbruch der Parkebenen Basement und Erdgeschoss sowie Errichtung...",
       "site_address": "Borsigallee 26",
