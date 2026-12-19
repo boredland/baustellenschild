@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-19T21:01:40.582158Z",
+    "last_updated": "2026-12-19T23:57:21.917084Z",
     "total": 1168,
-    "errors": 25,
+    "errors": 22,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -16540,7 +16540,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "23",
       "flurstueck": "205/1",
-      "fetched_at": "2026-08-15T16:50:37.653567+00:00",
+      "fetched_at": "2026-12-19T23:54:29.100018+00:00",
       "permit_number": "B-2021-1296-3",
       "description": "Anbau zur Wohnraumerweiterung im EG und OG\neines Einfamilienhauses mit inneren Umbauten",
       "site_address": "Leopold-Ehrmann-Straße 2",
