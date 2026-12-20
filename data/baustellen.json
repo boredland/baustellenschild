@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-19T23:57:21.917084Z",
+    "last_updated": "2026-12-20T03:13:30.675375Z",
     "total": 1168,
-    "errors": 22,
+    "errors": 25,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -16580,7 +16580,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "24",
       "flurstueck": "14/1",
-      "fetched_at": "2026-08-15T16:54:31.670935+00:00",
+      "fetched_at": "2026-12-20T02:58:07.790460+00:00",
       "permit_number": "B-2024-913-3",
       "description": "Errichtung eines Mehrfamilienhauses mit 3 Wohneinheiten sowie Herstellen von 2 Stellplätzen",
       "site_address": "Marktstraße 23",
@@ -16600,7 +16600,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "24",
       "flurstueck": "6/8",
-      "fetched_at": "2026-08-15T16:53:55.746198+00:00",
+      "fetched_at": "2026-12-20T02:57:31.887322+00:00",
       "permit_number": "B-2025-309-3",
       "description": "Nutzungsänderung einer Bankfiliale im UG und EG in ein Psychotraumatologisches Zentrum für Diagnostik und Therapie (PZDT)",
       "site_address": "Marktstraße 5",
