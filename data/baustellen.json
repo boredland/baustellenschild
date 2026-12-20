@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-20T19:24:13.994096Z",
+    "last_updated": "2026-12-20T22:55:45.810780Z",
     "total": 1168,
-    "errors": 27,
+    "errors": 20,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -21029,7 +21029,7 @@
       "gemarkung_label": "Kalbach Bezirk 65",
       "flur": "9",
       "flurstueck": "96/1",
-      "fetched_at": "2026-08-15T19:06:05.248669+00:00",
+      "fetched_at": "2026-12-20T22:44:53.190946+00:00",
       "permit_number": "B-2018-1414-4",
       "description": "Brandschutzrelevante Grundrissänderungen und Neubau einer Stellplatzanlage für 94 PKW und 40 Fahrräder",
       "site_address": "Talstraße 112",
