@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-20T22:55:45.810780Z",
+    "last_updated": "2026-12-21T08:25:51.302901Z",
     "total": 1168,
-    "errors": 20,
+    "errors": 23,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -18401,7 +18401,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "25",
       "flurstueck": "68/3",
-      "fetched_at": "2026-08-15T19:55:29.169202+00:00",
+      "fetched_at": "2026-12-21T08:20:54.487119+00:00",
       "permit_number": "B-2022-523-3",
       "description": "Rückbau des Dachgeschosses und Aufstockung von einem \nVollgeschoss auf das bestehende Erdgeschoss und einem \nStaffelgeschoss auf das Obergeschoss eines Einfamilienhauses",
       "site_address": "Haingasse 25",
