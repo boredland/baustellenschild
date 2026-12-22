@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-22T01:11:22.989775Z",
+    "last_updated": "2026-12-22T07:29:15.399012Z",
     "total": 1168,
-    "errors": 24,
+    "errors": 23,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -18702,7 +18702,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "27",
       "flurstueck": "37/0",
-      "fetched_at": "2026-08-15T21:03:06.854588+00:00",
+      "fetched_at": "2026-12-22T07:15:03.115318+00:00",
       "permit_number": "B-2023-485-3",
       "description": "Errichten eines Einfamilienhauses mit einem\nCarport und einem offenen Stellplatz",
       "site_address": "Landgraben 21",
