@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-22T15:28:08.221013Z",
+    "last_updated": "2026-12-22T21:13:42.879783Z",
     "total": 1168,
-    "errors": 23,
+    "errors": 22,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -18967,7 +18967,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "27",
       "flurstueck": "125/0",
-      "fetched_at": "2026-08-15T21:57:06.219196+00:00",
+      "fetched_at": "2026-12-22T20:58:17.369714+00:00",
       "permit_number": "B-2019-1059-3",
       "description": "Rückbau Dach und Neuerrichtung in \ngeänderter Form als Vollgeschoss zur \nWohnraumerweiterung an einem Einfamilienhaus",
       "site_address": "Klingenweg 11a",
