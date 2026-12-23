@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-23T14:49:41.033047Z",
+    "last_updated": "2026-12-23T20:37:22.907581Z",
     "total": 1168,
-    "errors": 26,
+    "errors": 27,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -19462,7 +19462,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "28",
       "flurstueck": "559/12",
-      "fetched_at": "2026-08-15T23:53:34.165647+00:00",
+      "fetched_at": "2026-12-23T20:21:49.118314+00:00",
       "permit_number": "B-2019-1556-3",
       "description": "Rückbau einer Doppelgarage und Errichtung eines Carports, \nAnbau zur Wohnraumerweiterung an einem Einfamilienhaus \nmit energetischer Sanierung der Fassade",
       "site_address": "Im Rosenträger 3",
