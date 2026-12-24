@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-24T00:53:29.442293Z",
+    "last_updated": "2026-12-24T07:12:53.988267Z",
     "total": 1168,
-    "errors": 15,
+    "errors": 26,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -1808,7 +1808,7 @@
       "gemarkung_label": "Sossenheim Bezirk 63",
       "flur": "19",
       "flurstueck": "12/4",
-      "fetched_at": "2026-08-16T02:25:55.577990+00:00",
+      "fetched_at": "2026-12-24T07:04:39.013658+00:00",
       "permit_number": "B-2022-1076-6",
       "description": "Errichten eines gewerblich genutzten Parkplatzes für 301 Stellplätze",
       "site_address": "Flurscheideweg 70",
