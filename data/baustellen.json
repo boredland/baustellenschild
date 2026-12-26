@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-26T04:12:24.611121Z",
+    "last_updated": "2026-12-26T11:02:27.662890Z",
     "total": 1168,
-    "errors": 27,
+    "errors": 23,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -14778,7 +14778,7 @@
       "gemarkung_label": "Schwanheim Bezirk 53",
       "flur": "10",
       "flurstueck": "1828/1",
-      "fetched_at": "2026-08-16T08:28:10.557082+00:00",
+      "fetched_at": "2026-12-26T10:48:48.417202+00:00",
       "permit_number": "B-2020-152-6",
       "description": "Rückbau und Wiederrichten des Daches in geänderter Form mit einem zusätzlichen Geschoss, Herstellen einer neuen Wohnung in einem Zweifamilienhaus",
       "site_address": "Blankenheimer Straße 9a",
@@ -17101,7 +17101,7 @@
       "gemarkung_label": "Frankfurt Bezirk 32",
       "flur": "554",
       "flurstueck": "262/3",
-      "fetched_at": "2026-08-16T09:06:57.164408+00:00",
+      "fetched_at": "2026-12-26T11:00:30.731011+00:00",
       "permit_number": "B-2021-1003-5",
       "description": "Rückbau Dachgeschoss, Neuerrichtung Obergeschoss und Dachgeschoss, Anbau Überdachung mit Freiluftküche",
       "site_address": "Lerchesbergring 75",
