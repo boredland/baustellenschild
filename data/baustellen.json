@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-25T20:16:57.156488Z",
+    "last_updated": "2026-12-26T00:00:52.833317Z",
     "total": 1168,
-    "errors": 19,
+    "errors": 27,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -5156,7 +5156,7 @@
       "gemarkung_label": "Sossenheim Bezirk 63",
       "flur": "20",
       "flurstueck": "69/2",
-      "fetched_at": "2026-08-16T07:19:29.154609+00:00",
+      "fetched_at": "2026-12-25T23:49:29.602959+00:00",
       "permit_number": "X-2024-119-6",
       "description": "Abbruch eines Bürogebäudes inkl. zweigeschossiger Tiefgarage",
       "site_address": "Wilhelm-Fay-Straße 31",
