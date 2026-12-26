@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-26T00:00:52.833317Z",
+    "last_updated": "2026-12-26T04:12:24.611121Z",
     "total": 1168,
     "errors": 27,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
@@ -5177,7 +5177,7 @@
       "gemarkung_label": "Sossenheim Bezirk 63",
       "flur": "20",
       "flurstueck": "145/4",
-      "fetched_at": "2026-08-16T07:52:54.117079+00:00",
+      "fetched_at": "2026-12-26T04:04:50.899551+00:00",
       "permit_number": "B-2025-401-6",
       "description": "Änderungen sowie Nutzungsänderung von Büro zu Archiv und Lager im EG - 2.OG. Errichten einer Einfriedung höher 2,00 m in einem Bürohaus",
       "site_address": "Wilhelm-Fay-Straße 30 - 34",
