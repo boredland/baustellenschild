@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-27T06:30:05.928318Z",
+    "last_updated": "2026-12-27T14:03:36.824336Z",
     "total": 1168,
     "errors": 22,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
@@ -15103,15 +15103,15 @@
       "gemarkung_label": "Schwanheim Bezirk 53",
       "flur": "10",
       "flurstueck": "1923/35",
-      "fetched_at": "2026-08-16T11:13:29.542492+00:00",
+      "fetched_at": "2026-12-27T14:00:28.121734+00:00",
       "permit_number": "B-2017-195-6",
       "description": "Aufzugsanbau mit WC-Anlage an der Schule, Einbau innen liegender Fluchttreppe und innere Umbauten",
       "site_address": "Gerolsteiner Straße 2",
       "parcel_info": "Schwanheim Bezirk 53 (511), 10, 1923/35",
       "builder_name": "Stadt Frankfurt am Main, der Magistrat",
-      "builder_address": "Solmsstr. 27",
+      "builder_address": "Solmsstraße 27",
       "builder_location": "60486 Frankfurt am Main",
-      "represented_by": "vertr. d. Frau Sigrid Eichler",
+      "represented_by": "vertr. d. Herrn André Strube",
       "architect_name": "Bauer Dipl.- Ing. Hilmar",
       "architect_address": "Bernardstraße 112",
       "architect_location": "63067 Offenbach",
