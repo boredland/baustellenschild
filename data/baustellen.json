@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-26T20:52:28.313766Z",
+    "last_updated": "2026-12-27T00:33:17.439366Z",
     "total": 1168,
-    "errors": 22,
+    "errors": 26,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -7622,7 +7622,7 @@
       "gemarkung_label": "Sossenheim Bezirk 63",
       "flur": "24",
       "flurstueck": "114/2",
-      "fetched_at": "2026-08-16T10:04:36.371985+00:00",
+      "fetched_at": "2026-12-27T00:26:21.896377+00:00",
       "permit_number": "B-2022-793-6",
       "description": "Errichtung eines Rechenzentrums sowie Herstellen von 30 Stellplätzen",
       "site_address": "Wilhelm-Fay-Straße 3 - 5",
@@ -17502,7 +17502,7 @@
       "gemarkung_label": "Frankfurt Bezirk 32",
       "flur": "554",
       "flurstueck": "325/2",
-      "fetched_at": "2026-08-16T10:24:15.825489+00:00",
+      "fetched_at": "2026-12-27T00:31:21.683884+00:00",
       "permit_number": "B-2022-516-5",
       "description": "Aufteilen eines Zweifamilienhauses in zwei Wohnungen, Errichten von Anbauten, Errichten von Balkonen sowie Rückbau und Wiedererrichten des Dachgeschosses in geänderter Form, Abbruch einer Garage",
       "site_address": "Lerchesbergring 86a",
@@ -17523,7 +17523,7 @@
       "gemarkung_label": "Frankfurt Bezirk 32",
       "flur": "554",
       "flurstueck": "334/0",
-      "fetched_at": "2026-08-16T10:26:27.533270+00:00",
+      "fetched_at": "2026-12-27T00:31:09.688397+00:00",
       "permit_number": "B-2020-460-5",
       "description": "Herstellen von 5 weiteren Gästewohnungen in einem Gästehaus der Goethe-Universität",
       "site_address": "Lerchesbergring 90",
