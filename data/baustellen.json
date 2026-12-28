@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-27T23:01:20.312547Z",
+    "last_updated": "2026-12-28T02:51:10.074206Z",
     "total": 1168,
-    "errors": 22,
+    "errors": 18,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -20548,7 +20548,7 @@
       "gemarkung_label": "Bergen-Enkheim Bezirk 68",
       "flur": "29",
       "flurstueck": "318/3",
-      "fetched_at": "2026-08-16T12:28:10.760784+00:00",
+      "fetched_at": "2026-12-28T02:33:57.665216+00:00",
       "permit_number": "B-2019-1161-3",
       "description": "Errichten eines Mehrfamilienhauses mit 5 Wohnungen \nsowie 9 Stellplätzen als Dreifachparker",
       "site_address": "Carl-Schultis-Straße 3",
