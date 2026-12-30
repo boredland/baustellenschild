@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-30T01:10:42.126572Z",
+    "last_updated": "2026-12-30T07:48:41.586525Z",
     "total": 1168,
-    "errors": 26,
+    "errors": 18,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -22435,7 +22435,7 @@
       "gemarkung_label": "Kalbach Bezirk 65",
       "flur": "12",
       "flurstueck": "78/0",
-      "fetched_at": "2026-08-16T16:27:17.939614+00:00",
+      "fetched_at": "2026-12-30T07:39:36.567830+00:00",
       "permit_number": "B-2024-74-4",
       "description": "Brandschutzrelevante Grundrissänderungen im 1.OG - 6.OG mit inneren Umbauten in einem Bürogebäude, Trullo C (III)",
       "site_address": "Olof-Palme-Straße 35",
