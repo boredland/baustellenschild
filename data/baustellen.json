@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-30T07:48:41.586525Z",
+    "last_updated": "2026-12-30T15:46:59.959874Z",
     "total": 1168,
-    "errors": 18,
+    "errors": 24,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -17936,7 +17936,7 @@
       "gemarkung_label": "Frankfurt Bezirk 32",
       "flur": "555",
       "flurstueck": "95/182",
-      "fetched_at": "2026-08-16T17:22:58.214422+00:00",
+      "fetched_at": "2026-12-30T15:44:00.060571+00:00",
       "permit_number": "B-2019-135-5",
       "description": "Errichtung eines Mehrfamilienhauses mit 4 Wohneinheiten und einer Tiefgarage mit 12 Stellplätzen und Autolift",
       "site_address": "Lerchesbergring 23",
@@ -18363,7 +18363,7 @@
       "gemarkung_label": "Frankfurt Bezirk 32",
       "flur": "555",
       "flurstueck": "105/2",
-      "fetched_at": "2026-08-16T17:25:58.220382+00:00",
+      "fetched_at": "2026-12-30T15:45:09.158107+00:00",
       "permit_number": "B-2020-44-5",
       "description": "Änderung eines Zweifamilienhauses in ein Einfamilienhaus mit Anbau zur Wohnraumerweiterung im UG, EG, 1. OG sowie Aufstockung um ein Staffelgeschoss mit Nutzungsänderung der Doppelgarage in Wohnraum, Errichtung einer Doppelgarage, Terrassenerweiterung im EG, Balkon im 1. OG, Loggia und Dachterrasse im Staffelgeschoss",
       "site_address": "Sachsenhäuser Landwehrweg 273",
@@ -18384,7 +18384,7 @@
       "gemarkung_label": "Frankfurt Bezirk 32",
       "flur": "555",
       "flurstueck": "107/0",
-      "fetched_at": "2026-08-16T17:27:04.228194+00:00",
+      "fetched_at": "2026-12-30T15:46:24.252931+00:00",
       "permit_number": "B-2024-510-5",
       "description": "Einrichten eines Anbaus zur Wohnraumerweiterung an einem Wohnhaus",
       "site_address": "Sachsenhäuser Landwehrweg 265",
