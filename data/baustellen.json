@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-31T09:58:36.799095Z",
+    "last_updated": "2026-12-31T17:55:37.602331Z",
     "total": 1168,
-    "errors": 24,
+    "errors": 22,
     "source": "https://www.bauaufsicht-frankfurt.de/service/bauschild"
   },
   "sites": [
@@ -22210,7 +22210,7 @@
       "gemarkung_label": "Seckbach Bezirk 39",
       "flur": "21",
       "flurstueck": "1206/2",
-      "fetched_at": "2026-08-16T18:58:42.138947+00:00",
+      "fetched_at": "2026-12-31T17:41:23.312047+00:00",
       "permit_number": "B-2022-714-3",
       "description": "Errichten von zwei Mehrfamilienwohnhäusern mit\n9 Wohneinheiten und einer Tiefgarage mit 11 Stellplätzen",
       "site_address": "Wilhelmshöher Straße 279a",
@@ -22222,9 +22222,9 @@
       "architect_name": "Dudler Karl",
       "architect_address": "Vogtstraße 50",
       "architect_location": "60322 Frankfurt am Main",
-      "site_manager_name": "Berker Dominik",
-      "site_manager_address": "Bundenweg 7",
-      "site_manager_location": "6032 Frankfurt am Main"
+      "site_manager_name": "Bodroizic Julijan",
+      "site_manager_address": "Heinrich-Lanz-Allee 38",
+      "site_manager_location": "60437 Frankfurt am Main"
     },
     {
       "gemarkung_id": 514,
